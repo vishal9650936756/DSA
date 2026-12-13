@@ -5,15 +5,14 @@ public:
         int curr_sub = 0;
 
         for(int i = 0;i < nums.size(); i++){
-
             curr_sub += nums[i];
-            max_sub = max(max_sub, curr_sub);
+            max_sub = max(curr_sub, max_sub);
 
             if(curr_sub < 0){
                 curr_sub = 0;
             }
         }
-        return(max_sub);
-        
+
+        return max_sub; 
     }
 };
